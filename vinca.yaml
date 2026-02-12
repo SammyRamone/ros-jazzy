@@ -43,6 +43,7 @@ skip_existing:
   - https://conda.anaconda.org/robostack-jazzy/
 
 packages_select_by_deps:
+  - spacenav
   - ament_cmake_core
   - ament_cmake_catch2
   - ament_cmake_mypy
